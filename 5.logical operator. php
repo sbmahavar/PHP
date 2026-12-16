@@ -1,0 +1,8 @@
+//Write a program for logical operator.
+<?php
+    $a = 10;
+    $b = 20;
+    echo "<br> AND : " . ($a < $b && $a == $b);
+    echo "<br> OR : " . ($a >= $b || $a != $b);
+    echo "<br> NOT : " . (!($a == $b));
+?>
