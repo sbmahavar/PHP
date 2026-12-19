@@ -1,0 +1,75 @@
+<?php
+// Write a program for string function.
+echo "<center><font size='6'>String function</font></center><br>";
+
+// chr() given the character value of the ASCII key
+echo "<br><b>chr()</b><br>";
+echo chr(65) . "<br>";
+echo chr(75) . "<br>";
+echo chr(50) . "<br>";
+
+// ord() --> return ASCII value of character
+echo "<br><b>ord()</b><br>";
+echo ord('patel computer') . "<br>";
+echo ord('123') . "<br>";
+
+// strtolower() --> make a string lower case
+echo "<br><b>strtolower()</b><br>";
+$a = "patel computer";
+echo strtolower($a) . "<br>";
+echo strtolower("Grace College") . "<br>";
+
+// strtoupper() --> make a string uppercase
+echo "<br><b>strtoupper()</b><br>";
+echo strtoupper("grace college") . "<br>";
+
+// ucfirst() --> make a string's first character uppercase
+echo "<br><b>ucfirst()</b><br>";
+echo ucfirst("this is my book") . "<br>";
+
+// ucwords() --> uppercase the first character of each word in a string
+echo "<br><b>ucwords()</b><br>";
+echo ucwords("we are friends") . "<br>";
+
+// strlen() --> get string length
+echo "<br><b>strlen()</b><br>";
+echo strlen("Raj patel") . "<br>";
+
+// ltrim() --> remove the spaces and \n, \t, etc. from the left side
+echo "<br><b>ltrim()</b><br>";
+$str = "    welcome \n\n\n";
+echo strlen($str) . "<br>";
+$s = ltrim($str);
+echo $s . "<br>";
+echo strlen($s) . "<br>";
+
+// trim() --> remove the spaces and \n, \t, etc. from all sides
+echo "<br><b>trim()</b><br>";
+$str = "    welcome \n\n\n";
+echo strlen($str) . "<br>";
+$s = trim($str);
+echo $s . "<br>";
+echo strlen($s) . "<br>";
+
+// substr() --> return part of a string
+echo "<br><b>substr()</b><br>";
+$str = "adcdc";
+echo substr($str, 1) . "<br>";
+echo substr($str, 1, 3) . "<br>";
+echo substr($str, 0, 4) . "<br>";
+
+echo substr($str, 0, 8) . "<br>";
+echo substr($str, -2) . "<br>"; // from back
+
+/* strcmp() :- String Comparison
+return < 0 if str1 is less than str2 return > 0 if str1 is 
+greater than str2 return 0 if str1 is equal than str2 a=97 
+A=65 */
+
+echo "<hr><b> strcmp() </b><br>";
+echo strcmp("hello", "hello") . "<br>";
+echo strcmp("Hello", "hello") . "<br>";
+echo strcmp("hello world", "hello") . "<br>";
+?>
+
+
