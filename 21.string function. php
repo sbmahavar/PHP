@@ -1,0 +1,20 @@
+<?php
+$a = "Sharmili";
+$b = "sharmili";
+echo strcasecmp($a, $b);
+?><br>
+
+<?php
+$string1 = "google.com";
+$newstring = strstr($string1, ".");
+echo $newstring;
+?><br>
+
+<?php
+echo stristr("Hello world!", "ll");
+?><br>
+
+<?php
+$my_str = 'The quick brown fox jumps over the lazy dog';
+echo str_replace("fox", "wolf", $my_str) . "\n";
+?><br>
