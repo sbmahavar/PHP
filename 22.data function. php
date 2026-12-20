@@ -1,0 +1,52 @@
+<?php
+echo date("d-m-Y");
+?><br>
+
+
+<?php
+$date = getdate();
+print_r($date);
+?><br>
+
+
+<?php
+$date = date_create("2013-03-15");
+date_add($date, date_interval_create_from_date_string("40 days"));
+echo date_format($date, "Y-m-d");
+?><br>
+
+
+<?php
+$date = date_create("2013-03-15");
+echo date_format($date, "Y/m/d");
+?><br>
+
+<?php
+if (checkdate(12, 30, 2010)) {
+    echo "date is valid";
+} else {
+    echo "date is not valid";
+}
+?><br>
+
+
+<?php
+echo time();
+?><br>
+
+
+<?php
+$userdate = mktime(6, 48, 0, 3, 31, 2010);
+echo date('d-m-Y', $userdate);
+?><br>
+
+
+<?php
+print_r(localtime());
+?><br>
+
+
+<?php
+$date = date_create("2013-03-15");
+echo date_format($date, "Y/m/d H:i:s");
+?><br>
