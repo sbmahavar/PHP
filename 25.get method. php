@@ -1,0 +1,25 @@
+<html>
+<head>
+    <title>HTML DEMO</title>
+</head>
+<body>
+    <form action="a.php" method="GET">
+        Name : <input type="text" name="sname"><br>
+        Age  : <input type="text" name="sage"><br>
+        <input type="submit" value="Submit"><br>
+    </form>
+</body>
+</html>
+
+
+
+<?php
+echo "<pre>";
+print_r($_GET);
+echo "</pre>";
+
+$name = $_GET['sname'];
+$age = $_GET['sage'];
+
+echo "Welcome $name. Your age is $age.";
+?>
