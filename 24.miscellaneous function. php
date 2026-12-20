@@ -1,0 +1,12 @@
+<?php
+    $studentname = ""; // Default empty value (corrected syntax)
+    include("studentname.php"); // Includes and runs the external file
+    $name = $studentname;
+    echo $name;
+?>
+
+
+<?php
+    define("PI", 3.14); // Defines a constant named PI
+    echo PI;            // Outputs: 3.14
+?>
