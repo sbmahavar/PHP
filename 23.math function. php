@@ -1,0 +1,75 @@
+<?php
+echo abs(-54.2);
+?>
+
+
+<?php
+echo ceil(5.5);
+?>
+
+
+<?php
+echo floor(4.5);
+?>
+
+
+<?php
+echo round(4.56);
+?>
+
+
+<?php
+echo fmod(10, 3);
+?>
+
+
+<?php
+echo min(10, 20, 30);
+?>
+
+
+<?php
+echo max(10, 20, 30);
+?>
+
+
+<?php
+echo sqrt(4);
+?>
+
+
+<?php
+echo rand(1, 10);
+?>
+
+
+<?php
+echo bindec("111");
+?>
+
+
+<?php
+echo decbin(7);
+?>
+
+
+<?php
+echo hexdec("78");
+?>
+
+
+<?php
+echo dechex(120);
+?>
+
+
+<?php
+echo is_finite(2);
+?>
+
+
+<?php
+echo var_dump(is_infinite(log(0)));
+?>
+
+
