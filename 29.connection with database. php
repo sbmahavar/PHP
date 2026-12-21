@@ -1,0 +1,23 @@
+<?php
+$con = mysqli_connect("localhost", "root", "");
+
+if ($con) {
+    echo "<br> Connection done successfully";
+} else {
+    echo "<br> Connection not done: " . mysqli_connect_error();
+    exit();
+}
+
+$db = mysqli_select_db($con, "sem_2");
+
+if ($db) {
+    echo "<br> db selected";
+} else {
+    $d = mysqli_query($con, "CREATE DATABASE sem_2");
+    if ($d) {
+        echo "<br> db created";
+    } else {
+        echo "<br> db NOT created";
+    }
+}
+?>
