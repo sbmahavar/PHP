@@ -1,0 +1,27 @@
+<?php
+$con = mysqli_connect("localhost", "root", "");
+if ($con)
+{
+    echo "<br> Connection done successfully";
+}
+else
+{
+    echo "<br> Connection not done";
+    mysqli_connect_error();
+}
+$db = mysqli_select_db($con, "sem-2");
+if ($db)
+{
+    echo "<br> Database sem-2 selected";
+}
+$sql = "delete from student where stud-id = 1";
+if ($con->query($sql) === TRUE)
+{
+    echo "<br> Record deleted successfully";
+}
+else
+{
+    echo "<br> Record not deleted";
+}
+$con->close();
+?>
