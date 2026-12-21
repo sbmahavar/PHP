@@ -1,0 +1,28 @@
+<?php
+// Define the (x, y) coordinates for the 3 vertices of the polygon (triangle)
+$values = array(
+    150, 50,   // Point 1 (x1, y1)
+    50, 250,   // Point 2 (x2, y2)
+    250, 250   // Point 3 (x3, y3)
+);
+
+// Create a blank 300x300 true-color image canvas
+$image = imagecreatetruecolor(300, 300);
+
+// Allocate green for the background and fill the canvas
+$background_color = imagecolorallocate($image, 0, 153, 0);
+imagefill($image, 0, 0, $background_color);
+
+// Allocate white for the polygon outline
+$image_color = imagecolorallocate($image, 255, 255, 255);
+
+// Draw the polygon (3 vertices) on the image
+imagepolygon($image, $values, 3, $image_color);
+
+// Set the content type header and output the image as a PNG
+header('Content-type: image/png');
+imagepng($image);
+
+// Free up memory (optional in PHP 8+)
+imagedestroy($image);
+?>
