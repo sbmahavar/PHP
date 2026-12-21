@@ -1,0 +1,32 @@
+<?php
+    $con = mysqli_connect("localhost", "root", "");
+    if ($con)
+    {
+        echo "<br> Connection done successfully";
+    }
+    else
+    {
+        echo "<br> Connection not done";
+        echo mysqli_connect_error();
+    }
+
+    $db = mysqli_select_db($con, "sem-2");
+    if ($db)
+    {
+        echo "<br> Database sem-2 selected";
+    }
+
+    // Note: The end of the WHERE clause is cut off in the photo (e.g., where stud_id = 1;)
+    $sql = "update student set stud_name = 'Aman' where stud_id = 1"; 
+
+    if ($con->query($sql) === TRUE)
+    {
+        echo "<br> Record updated successfully";
+    }
+    else
+    {
+        echo "<br> Record not updated";
+    }
+
+    $con->close();
+?>
