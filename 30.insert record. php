@@ -1,0 +1,33 @@
+<?php
+// 1. Connect to the MySQL server
+$con = mysqli_connect("localhost", "root", "");
+
+if ($con) {
+    echo "<br> Connection done successfully";
+} else {
+    echo "<br> Connection not done: " . mysqli_connect_error();
+    exit();
+}
+
+// 2. Select the database
+$db = mysqli_select_db($con, "sem-2");
+
+if ($db) {
+    echo "<br> Database sem-2 selected";
+} else {
+    echo "<br> Database selection failed: " . mysqli_error($con);
+    exit();
+}
+
+// 3. Insert the record into the 'student' table
+$sql = "INSERT INTO student VALUES (1, 'Raj', 18)";
+
+if ($con->query($sql) === TRUE) {
+    echo "<br> Record created successfully";
+} else {
+    echo "<br> Error inserting record: " . $con->error;
+}
+
+// 4. Close the connection
+$con->close();
+?>
